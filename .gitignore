@@ -1,0 +1,25 @@
+# окружение и кэши
+.venv/
+cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# исходная выгрузка OSM: ~380 МБ, больше лимита GitHub (100 МБ); скачивается заново (см. README)
+data/raw/
+# промежуточные слои: восстанавливаются скриптами 01–03 из .pbf
+data/interim/osm_ekb.gpkg
+data/interim/blocks_ekb.gpkg
+data/interim/districts_ekb.gpkg
+
+# резервные и рабочие копии
+*.bak.gpkg
+*копия*.gpkg
+data/processed/blocks_features.labeled_*.gpkg
+data/processed/from_second.gpkg
+
+# служебные файлы SQLite и QGIS
+*.gpkg-wal
+*.gpkg-shm
+*.qgz~
+*.qgs~

@@ -1,0 +1,14 @@
+Двойная разметка: 84 кварталов
+Совпадение: 73.8%
+Каппа Коэна: 0.691
+
+разметчик 2  excluded  green  industrial  izhs  mkd_high  mkd_low  mkd_mid  public
+разметчик 1                                                                       
+excluded           12      5           0     0         0        1        0       0
+green               1      1           0     0         0        0        0       0
+industrial          0      0           3     1         0        0        0       0
+izhs                0      1           0    18         0        0        0       0
+mkd_high            0      0           0     0        12        0        0       0
+mkd_low             0      0           0     0         0        1        1       3
+mkd_mid             0      0           0     0         3        3        7       2
+public              0      0           0     0         0        0        1       8

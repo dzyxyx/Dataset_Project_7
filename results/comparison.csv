@@ -1,0 +1,4 @@
+﻿,f1_macro_mean,f1_macro_std,f1_macro_min,f1_macro_max
+rules,0.4613,0.0788,0.2868,0.6216
+logreg,0.5804,0.0898,0.4352,0.7857
+gboost,0.5917,0.0662,0.4363,0.7219
